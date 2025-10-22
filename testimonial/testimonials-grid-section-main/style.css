@@ -1,0 +1,117 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Barlow Semi Condensed", sans-serif;
+}
+
+main{
+    background-color:hsl(214, 17%, 92%);
+    display: flex;
+    justify-content: center;
+
+}
+
+main>section{
+    background-color:aqua;
+    width: 75%;
+    display: grid;
+    grid-template-columns: 25% 25% 25% 25%;
+    grid-template-rows: 25em 25em;
+
+}
+
+main>section>article{
+    border-radius: 0.5em;
+    padding: 2em;
+}
+
+#art1{
+    grid-column: span 2;
+    background-color:  hsl(263, 55%, 52%);
+}
+
+#art2{
+    grid-row: span 2;
+    background-color: hsl(0, 0%, 81%);
+}
+
+#art3{
+    grid-column: span 2;
+    background-color: hsl(0, 0%, 100%);
+}
+
+#art4{
+    background-color: hsl(0, 0%, 100%);
+}
+
+
+#art5{
+    grid-column: span 2;
+    background-color: hsl(217, 19%, 35%);
+}
+
+
+article> .content>p{
+    color: aliceblue;
+    margin-top:2em;
+    font-weight:200px;
+}
+
+#art3> .content > h3,
+#art4> .content > h3{
+
+        color:hsl(263, 55%, 52%)                               
+}
+
+#art3> .content > h3,
+#art4> .content > h3{
+    color:  hsl(263, 55%, 52%)                               ;
+}
+
+#art3> .content > p,
+#art4> .content > p{
+    color: rgb(40,47,47);
+}
+
+#art3> .profile > div > h5,
+#art3> .profile > div > h5{
+
+    color: antiquewhite;
+}
+
+article.profile{
+    display:flex;
+    gap:1em;
+}
+
+article> .profile>div>img{
+    border-radius: 51px;
+    width: 2em;
+}
+
+article> .profile>div>h6{
+    font-weight: 300;
+    margin-top: 0.9em;
+}
+
+article> .content>h3{
+    color: aliceblue;
+    font-weight: 600;
+}
+
+article> .content>p{
+    color: aliceblue;
+    margin-top: 2em;
+    font-weight: 200px;
+}
+
+#art3> .content
+
+
+
+/* methods to provide color
+name
+hexadecimal
+rgba alpha transparency
+hsl */
